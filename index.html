@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rapport de Stage — Akram Fattouh</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ====== COVER ====== -->
+  <section class="cover" id="top">
+    <div class="cover-overlay"></div>
+    <div class="cover-grid"></div>
+    <div class="cover-content">
+      <h1 class="cover-title">RAPPORT DE STAGE</h1>
+      <p class="cover-subtitle">Diagnostic Électronique Embarqué Automobile</p>
+      <div class="cover-divider"></div>
+      <div class="cover-info">
+        <div class="cover-row"><span class="cover-label">Réalisé par</span><span class="cover-value gold">Akram Fattouh</span></div>
+        <div class="cover-row"><span class="cover-label">Encadré par</span><span class="cover-value">EL ALLALI M'Hamed</span></div>
+        <div class="cover-row"><span class="cover-label">Lieu</span><span class="cover-value">Garage Auto Fattouh — Souk Sebt</span></div>
+        <div class="cover-row"><span class="cover-label">Période</span><span class="cover-value">27 Avril 2026 — 7 Juin 2026</span></div>
+      </div>
+      <div class="cover-school">
+        <p>CITÉ DES MÉTIERS ET DES COMPÉTENCES — BÉNI MELLAL</p>
+        <p class="cover-year">Année de formation 2025 — 2026</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TOOLBAR ====== -->
+  <div class="toolbar" id="toolbar">
+    <div class="toolbar-inner">
+      <span class="toolbar-title">Rapport de Stage — Akram Fattouh</span>
+      <div class="toolbar-actions">
+        <button class="toolbar-btn" onclick="window.print()" title="Imprimer / PDF">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 14h12v8H6z"/></svg>
+          Imprimer / PDF
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ====== SIDEBAR ====== -->
+  <nav class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h2>Navigation</h2>
+      <button class="sidebar-close" id="sidebarClose" aria-label="Fermer">&times;</button>
+    </div>
+    <ul class="sidebar-links">
+      <li><a href="#dedicace">Dédicace</a></li>
+      <li><a href="#remerciements">Remerciements</a></li>
+      <li><a href="#sommaire">Sommaire</a></li>
+      <li><a href="#introduction">Introduction</a></li>
+      <li><a href="#entreprise">Présentation de l'entreprise</a></li>
+      <li class="has-sub">
+        <a href="#travaux">Travaux effectués</a>
+        <ul class="sidebar-sub">
+          <li><a href="#tache-1">Vidange moteur</a></li>
+          <li><a href="#tache-2">Plaquettes de frein</a></li>
+          <li><a href="#tache-3">Courroie de distribution</a></li>
+          <li><a href="#tache-4">Volant moteur</a></li>
+          <li><a href="#tache-5">Kit d'embrayage</a></li>
+          <li><a href="#tache-6">Pompe à eau</a></li>
+          <li><a href="#tache-7">Purge circuit de freinage</a></li>
+          <li><a href="#tache-8">Diagnostic électronique</a></li>
+          <li><a href="#tache-9">Démarreur</a></li>
+          <li><a href="#tache-10">Remplacement de batterie</a></li>
+          <li><a href="#tache-11">Circuit de refroidissement</a></li>
+          <li><a href="#tache-12">Changement de filtres</a></li>
+        </ul>
+      </li>
+      <li><a href="#conclusion">Conclusion</a></li>
+    </ul>
+    <a href="#top" class="sidebar-top">↑ Retour en haut</a>
+  </nav>
+
+  <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+
+  <!-- ====== MAIN ====== -->
+  <main class="main">
+
+    <!-- DÉDICACE -->
+    <section class="section" id="dedicace">
+      <h2 class="section-title">Dédicace</h2>
+      <p class="section-intro">Avec grand amour, je dédie ce rapport aux personnes qui ont marqué ma vie durant mes études :</p>
+      <div class="dedicace-grid">
+        <div class="dedicace-item">
+          <h3>Mes parents</h3>
+          <p>Pour leur sacrifice et soutien indéfectible</p>
+        </div>
+        <div class="dedicace-item">
+          <h3>Mes formateurs</h3>
+          <p>Pour leur aide et sens des responsabilités</p>
+        </div>
+        <div class="dedicace-item">
+          <h3>Mes amis</h3>
+          <p>Pour leur amitié et respect</p>
+        </div>
+        <div class="dedicace-item">
+          <h3>Le personnel du Garage Auto Fattouh</h3>
+          <p>Pour leur accueil et encadrement</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- REMERCIEMENTS -->
+    <section class="section" id="remerciements">
+      <h2 class="section-title">Remerciements</h2>
+      <div class="quote-block">
+        <p>Avant d'entamer la rédaction de ce rapport, je tiens à présenter mes sincères remerciements à tous mes formateurs qui m'ont formé, encadré, conseillé et initié à la vie professionnelle.</p>
+        <p class="quote-highlight">Je remercie particulièrement <span class="gold">EL ALLALI M'Hamed</span>, l'ensemble du personnel du <span class="gold">Garage Auto Fattouh</span>, ainsi que la direction du centre <span class="gold">CMC</span> de Béni Mellal.</p>
+        <p>Finalement, je remercie toute personne ayant contribué, de près ou de loin, à la réalisation de ce travail.</p>
+      </div>
+    </section>
+
+    <!-- SOMMAIRE -->
+    <section class="section" id="sommaire">
+      <h2 class="section-title">Sommaire</h2>
+      <div class="toc">
+        <a href="#introduction" class="toc-item"><span class="toc-num">1</span> Introduction</a>
+        <a href="#entreprise" class="toc-item"><span class="toc-num">2</span> Présentation de l'entreprise</a>
+        <a href="#travaux" class="toc-item"><span class="toc-num">3</span> Travaux effectués</a>
+        <a href="#tache-1" class="toc-item toc-sub">Tâche 1 — Vidange moteur</a>
+        <a href="#tache-2" class="toc-item toc-sub">Tâche 2 — Changement de plaquettes de frein</a>
+        <a href="#tache-3" class="toc-item toc-sub">Tâche 3 — Changement de courroie de distribution</a>
+        <a href="#tache-4" class="toc-item toc-sub">Tâche 4 — Changement de volant moteur</a>
+        <a href="#tache-5" class="toc-item toc-sub">Tâche 5 — Changement de kit d'embrayage</a>
+        <a href="#tache-6" class="toc-item toc-sub">Tâche 6 — Changement de pompe à eau</a>
+        <a href="#tache-7" class="toc-item toc-sub">Tâche 7 — Purge du circuit de freinage</a>
+        <a href="#tache-8" class="toc-item toc-sub">Tâche 8 — Diagnostic électronique</a>
+        <a href="#tache-9" class="toc-item toc-sub">Tâche 9 — Dépose et repose de démarreur</a>
+        <a href="#tache-10" class="toc-item toc-sub">Tâche 10 — Remplacement de batterie</a>
+        <a href="#tache-11" class="toc-item toc-sub">Tâche 11 — Circuit de refroidissement</a>
+        <a href="#tache-12" class="toc-item toc-sub">Tâche 12 — Changement de filtres</a>
+        <a href="#conclusion" class="toc-item"><span class="toc-num">4</span> Conclusion</a>
+      </div>
+    </section>
+
+    <!-- INTRODUCTION -->
+    <section class="section" id="introduction">
+      <h2 class="section-title">Introduction</h2>
+      <p>Le stage est une opportunité qui permet au stagiaire de mettre en pratique ses acquis théoriques et d'avoir un contact direct avec la vie professionnelle, qui exige maîtrise technique et sens du pratique.</p>
+      <p>J'ai souhaité effectuer ce stage chez <strong>Garage Auto Fattouh (Souk Sebt)</strong>, car cette société opère dans le domaine de l'automobile, un secteur qui m'intéresse particulièrement.</p>
+      <p>Après envoi de mon CV et de ma lettre de motivation, le responsable m'a contacté pour m'informer qu'il acceptait de m'intégrer au sein de son équipe pour une durée de 1 mois. Voici donc le déroulement de mon stage et les activités auxquelles j'ai pu prendre part.</p>
+    </section>
+
+    <!-- PRÉSENTATION DE L'ENTREPRISE -->
+    <section class="section" id="entreprise">
+      <h2 class="section-title">Présentation de l'entreprise</h2>
+      <p><strong>Garage Auto Fattouh</strong> est un garage multimarques situé à Souk Sebt, dans la région de Béni Mellal. Spécialisé dans la maintenance, la réparation et le diagnostic électronique des véhicules automobiles, le garage offre une gamme complète de services allant de la simple vidange aux opérations les plus complexes sur moteur, transmission et systèmes électroniques.</p>
+      <p>L'atelier est équipé d'outillages professionnels incluant valise de diagnostic multimarques, pont élévateur, compresseur, et outils de calage moteur. Le garage accueille une clientèle variée composée de particuliers et de professionnels, et intervient sur tous types de véhicules essence et diesel, de la citadine au véhicule utilitaire.</p>
+      <p>Durant mon stage, j'ai eu l'opportunité de participer activement aux opérations d'entretien et de réparation sous la supervision du chef d'atelier et des mécaniciens expérimentés, ce qui m'a permis de consolider mes compétences techniques et de découvrir les réalités du métier.</p>
+    </section>
+
+    <!-- TRAVAUX EFFECTUÉS -->
+    <section class="section" id="travaux">
+      <h2 class="section-title">Travaux effectués</h2>
+      <p>Au cours de mon stage, j'ai eu l'opportunité de réaliser les travaux suivants, allant des opérations d'entretien de base aux interventions plus complexes sur les systèmes mécaniques et électroniques du véhicule.</p>
+    </section>
+
+    <!-- TASK 1 -->
+    <section class="task" id="tache-1">
+      <h3 class="task-title"><span class="task-badge">01</span> Vidange moteur</h3>
+      <p class="task-desc">La vidange moteur est l'opération d'entretien la plus fréquente en atelier. Elle consiste à remplacer l'huile moteur usagée et le filtre à huile pour garantir la lubrification optimale du moteur.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Couper le contact, serrer le frein à main et ouvrir le capot</li>
+        <li>Ouvrir le bouchon de remplissage d'huile en haut du moteur pour faciliter l'écoulement</li>
+        <li>Lever le véhicule avec le cric hydraulique et le poser sur chandelles</li>
+        <li>Placer un bac de récupération sous le carter moteur</li>
+        <li>Dévisser le bouchon de vidange avec une douille Torx 45 (premiers tours au cliquet, finir à la main)</li>
+        <li>Laisser l'huile s'écouler environ 10 minutes</li>
+        <li>Remettre le bouchon de vidange et le serrer au couple (25 Nm)</li>
+        <li>Remplacer le filtre à huile : dévisser l'ancien, huiler le joint du nouveau, visser à la main puis 3/4 de tour</li>
+        <li>Reposer le véhicule au sol, ajouter 90% de la quantité d'huile préconisée par l'entonnoir</li>
+        <li>Démarrer 30 secondes pour remplir le filtre, arrêter et vérifier le niveau à la jauge</li>
+        <li>Réajuster si besoin et refermer le bouchon</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Cric hydraulique — chandelles — douille Torx 45 — cliquet + rallonge — bac de récupération — entonnoir — chiffon — clé dynamométrique</div>
+      <div class="caution-box"><strong>Point d'attention :</strong> Ne jamais contrôler le niveau moteur en marche. Niveau optimal = proche du MAX, jamais au-dessus.</div>
+    </section>
+
+    <!-- TASK 2 -->
+    <section class="task" id="tache-2">
+      <h3 class="task-title"><span class="task-badge">02</span> Changement de plaquettes de frein</h3>
+      <p class="task-desc">Le remplacement des plaquettes de frein est essentiel pour la sécurité du véhicule. Les plaquettes usées réduisent l'efficacité du freinage et peuvent endommager les disques.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Desserrer légèrement les vis de roue avant de lever le véhicule</li>
+        <li>Lever le véhicule et déposer la roue</li>
+        <li>Localiser l'étrier de frein sur le disque</li>
+        <li>Dévisser les 2 vis de guidage de l'étrier (clé de 7 ou Torx selon modèle)</li>
+        <li>Sortir l'étrier et le suspendre sans tendre le flexible de frein (utiliser un fil)</li>
+        <li>Retirer les anciennes plaquettes usées du support</li>
+        <li>Repousser le piston de l'étrier vers l'intérieur à l'aide d'un repousse-piston</li>
+        <li>Graisser légèrement les glissières du support (pas les surfaces de friction)</li>
+        <li>Installer les nouvelles plaquettes en respectant le sens (indicateur d'usure vers l'extérieur)</li>
+        <li>Remonter l'étrier et serrer les vis au couple constructeur</li>
+        <li>Pomper plusieurs fois sur la pédale de frein avant de démarrer pour repositionner les pistons</li>
+        <li>Faire un essai à basse vitesse pour vérifier l'efficacité</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Cric + chandelles — clé de 7 ou Torx — repousse-piston — fil ou crochet — graisse haute température — clé dynamométrique</div>
+      <div class="caution-box"><strong>Point d'attention :</strong> Ne jamais démarrer sans avoir pompé la pédale de frein — la pédale sera molle et le freinage inexistant.</div>
+    </section>
+
+    <!-- TASK 3 -->
+    <section class="task" id="tache-3">
+      <h3 class="task-title"><span class="task-badge">03</span> Changement de courroie de distribution</h3>
+      <p class="task-desc">Le remplacement de la courroie de distribution est une opération critique qui nécessite précision et rigueur. Une erreur de calage peut provoquer des dommages catastrophiques au moteur.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Débrancher la batterie (borne négative en premier)</li>
+        <li>Retirer les caches plastiques du compartiment moteur pour accéder à la distribution</li>
+        <li>Amener le moteur au point mort haut (PMH) du cylindre n°1 : aligner les repères de distribution</li>
+        <li>Bloquer le volant moteur avec un outil de calage pour éviter toute rotation</li>
+        <li>Déposer la ou les courroies accessoires si elles gênent l'accès</li>
+        <li>Déposer le tendeur de courroie de distribution en desserrant son axe central</li>
+        <li>Retirer la courroie usagée avec précaution sans déranger les repères</li>
+        <li>Vérifier l'état du galet tendeur et du galet enrouleur — les remplacer systématiquement avec la courroie (kit complet)</li>
+        <li>Poser la nouvelle courroie en commençant par le pignon de vilebrequin, puis les arbres à cames, puis le galet</li>
+        <li>Mettre le tendeur en tension conformément aux préconisations constructeur</li>
+        <li>Faire tourner le moteur à la main (2 tours complets) et vérifier les repères de calage</li>
+        <li>Rebrancher la batterie, démarrer et vérifier l'absence de bruits anormaux</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Jeu de clés + douilles — outils de calage constructeur — repousse-courroie — clé dynamométrique — kit complet courroie</div>
+      <div class="caution-box critical"><strong>Point d'attention :</strong> Opération critique — un mauvais calage peut casser le moteur au démarrage (contact soupapes/pistons). Toujours utiliser les outils de calage spécifiques au modèle.</div>
+    </section>
+
+    <!-- TASK 4 -->
+    <section class="task" id="tache-4">
+      <h3 class="task-title"><span class="task-badge">04</span> Changement de volant moteur</h3>
+      <p class="task-desc">Le volant moteur est un composant essentiel qui assure la transmission de la puissance entre le moteur et la boîte de vitesses. Son remplacement nécessite le démontage de la boîte.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Déposer la boîte de vitesses (nécessite un pont ou cric de boîte)</li>
+        <li>Déposer le mécanisme d'embrayage (plateau presseur + disque) si présent</li>
+        <li>Marquer la position du volant moteur par rapport au vilebrequin avant démontage</li>
+        <li>Bloquer le volant en rotation avec un outil de blocage dédié</li>
+        <li>Dévisser les vis de fixation du volant sur le vilebrequin (souvent 8 vis à couple élevé)</li>
+        <li>Retirer le volant — attention au poids (6 à 12 kg)</li>
+        <li>Vérifier l'état du joint d'huile arrière de vilebrequin — le remplacer systématiquement</li>
+        <li>Installer le nouveau volant en respectant le repère de calage angulaire</li>
+        <li>Serrer les vis au couple constructeur (70 à 120 Nm selon modèle)</li>
+        <li>Remonter l'embrayage (centrer le disque avec l'outil de centrage) puis la boîte de vitesses</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Pont ou cric de boîte — outil de blocage volant — clé dynamométrique — outil centrage embrayage — jeu de douilles longues</div>
+      <div class="caution-box critical"><strong>Point d'attention :</strong> Toujours remplacer le joint spi arrière de vilebrequin lors de cette opération. Ne pas réutiliser les vis auto-freinées du volant.</div>
+    </section>
+
+    <!-- TASK 5 -->
+    <section class="task" id="tache-5">
+      <h3 class="task-title"><span class="task-badge">05</span> Changement de kit d'embrayage</h3>
+      <p class="task-desc">L'embrayage est un organe de transmission qui s'use naturellement avec le temps. Le remplacement du kit complet (disque, plateau, butée) restaure le confort de conduite et l'efficacité de la transmission.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Déposer la boîte de vitesses (accès par le bas du véhicule, nécessite pont élévateur)</li>
+        <li>Repérer la position du plateau presseur sur le volant moteur (marque à la craie)</li>
+        <li>Dévisser les 6 vis du plateau presseur en croix, progressivement pour ne pas déformer</li>
+        <li>Retirer le plateau presseur, le disque d'embrayage et la butée</li>
+        <li>Inspecter le volant moteur : rayures profondes → rectification ou remplacement</li>
+        <li>Nettoyer le logement de la butée de débrayage sur la boîte</li>
+        <li>Installer le nouveau disque d'embrayage centré avec l'outil de centrage</li>
+        <li>Poser le plateau presseur neuf, serrer les vis en étoile progressivement au couple</li>
+        <li>Remplacer la butée de débrayage (jamais réutiliser l'ancienne)</li>
+        <li>Lubrifier légèrement l'arbre primaire de boîte et les cannelures (pas le disque)</li>
+        <li>Reposer la boîte de vitesses, vérifier la course de pédale d'embrayage</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Pont élévateur — cric de boîte — outil de centrage disque — clé dynamométrique — kit embrayage complet</div>
+      <div class="caution-box"><strong>Point d'attention :</strong> Ne jamais graisser la face du disque d'embrayage. Un centrage imparfait empêche l'introduction de la boîte de vitesses.</div>
+    </section>
+
+    <!-- TASK 6 -->
+    <section class="task" id="tache-6">
+      <h3 class="task-title"><span class="task-badge">06</span> Changement de pompe à eau</h3>
+      <p class="task-desc">La pompe à eau assure la circulation du liquide de refroidissement dans le moteur. Une fuite ou un grippage peut provoquer une surchauffe grave.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Laisser le moteur refroidir complètement avant d'intervenir</li>
+        <li>Drainer le circuit de refroidissement en ouvrant le bouchon de vidange du radiateur</li>
+        <li>Déposer les durites et tuyauteries reliées à la pompe</li>
+        <li>Déposer la courroie d'entraînement de la pompe (distribution ou accessoire selon modèle)</li>
+        <li>Dévisser les vis de fixation de la pompe sur le moteur</li>
+        <li>Retirer la pompe usée et nettoyer soigneusement le plan de joint</li>
+        <li>Poser le joint neuf et installer la nouvelle pompe, serrer les vis au couple</li>
+        <li>Reposer toutes les courroies et tuyaux</li>
+        <li>Remplir le circuit avec un mélange eau déminéralisée + antigel 50/50</li>
+        <li>Purger l'air du circuit (ouvrir les vis de purge), démarrer et vérifier la température</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Cric + chandelles — jeu de clés et douilles — bac de récupération — clé dynamométrique — joint de pompe — antigel</div>
+      <div class="caution-box critical"><strong>Point d'attention :</strong> Ne jamais ouvrir le bouchon de radiateur sur un moteur chaud — risque de brûlures graves par le liquide sous pression.</div>
+    </section>
+
+    <!-- TASK 7 -->
+    <section class="task" id="tache-7">
+      <h3 class="task-title"><span class="task-badge">07</span> Purge du circuit de freinage</h3>
+      <p class="task-desc">La purge du circuit de freinage élimine l'air présent dans les canalisations. L'air compressible réduit l'efficacité du freinage et rend la pédale molle.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Vérifier et compléter le niveau de liquide de frein dans le bocal</li>
+        <li>Commencer par la roue la plus éloignée du maître-cylindre (arrière droit en général)</li>
+        <li>Fixer un petit tuyau transparent sur la vis de purge de l'étrier concerné</li>
+        <li>Plonger l'autre extrémité dans un bidon de récupération</li>
+        <li>Demander à un assistant de pomper et maintenir la pédale enfoncée</li>
+        <li>Ouvrir la vis de purge d'un demi-tour : la pédale descend, le liquide et les bulles s'échappent</li>
+        <li>Fermer la vis avant que la pédale touche le plancher</li>
+        <li>Répéter jusqu'à n'avoir plus de bulles dans le tuyau</li>
+        <li>Passer dans l'ordre : arrière gauche → avant droit → avant gauche</li>
+        <li>Vérifier et compléter le niveau à chaque roue</li>
+        <li>Nettoyer tous les purgeurs avec du nettoyant frein (liquide très corrosif)</li>
+        <li>Tester la pédale : elle doit être ferme immédiatement à l'appui</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Tuyau transparent — bidon de récupération — liquide de frein DOT 4 — clé de purge 8 mm — nettoyant frein</div>
+      <div class="caution-box"><strong>Point d'attention :</strong> Le liquide de frein DOT 4 est hautement corrosif. À remplacer tous les 2 ans car il absorbe l'humidité et perd en efficacité.</div>
+    </section>
+
+    <!-- TASK 8 -->
+    <section class="task" id="tache-8">
+      <h3 class="task-title"><span class="task-badge">08</span> Diagnostic électronique — Lecture des codes défauts</h3>
+      <p class="task-desc">Le diagnostic électronique est au cœur de ma formation. Il permet d'interroger les calculateurs embarqués du véhicule pour identifier les dysfonctionnements.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Localiser la prise OBD2 du véhicule (sous le tableau de bord côté conducteur)</li>
+        <li>Brancher la valise de diagnostic sur la prise OBD2</li>
+        <li>Allumer le contact sans démarrer (position MAR/ON)</li>
+        <li>Sélectionner la marque et le modèle sur la valise</li>
+        <li>Lancer un scan complet pour interroger tous les calculateurs (moteur, ABS, airbag, BVA...)</li>
+        <li>Relever tous les codes défauts présents (P = moteur, C = châssis, B = carrosserie)</li>
+        <li>Identifier les défauts actifs (présents) et mémorisés (passés)</li>
+        <li>Consulter la documentation technique pour interpréter les codes</li>
+        <li>Effectuer les réparations nécessaires selon les codes relevés</li>
+        <li>Effacer les codes défauts après réparation</li>
+        <li>Vérifier qu'aucun code ne revient après essai routier</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Valise diagnostic multimarques — câble OBD2 — documentation technique — oscilloscope auto — multimètre</div>
+      <div class="caution-box"><strong>Point d'attention :</strong> Effacer les codes sans réparer la cause n'est pas une solution — le défaut reviendra. Toujours diagnostiquer la cause racine.</div>
+    </section>
+
+    <!-- TASK 9 -->
+    <section class="task" id="tache-9">
+      <h3 class="task-title"><span class="task-badge">09</span> Dépose et repose de démarreur</h3>
+      <p class="task-desc">Le démarreur est un moteur électrique qui lance le moteur thermique. Ses pannes les plus fréquentes sont l'usure des charbons et le grippage du solénoïde.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Débrancher la batterie (borne négative) avant toute intervention électrique</li>
+        <li>Localiser le démarreur sur le moteur (côté boîte de vitesses, en bas)</li>
+        <li>Débrancher les câbles électriques en notant leur position</li>
+        <li>Dévisser les vis de fixation du démarreur (2 à 3 vis)</li>
+        <li>Extraire le démarreur (attention au poids : 2 à 5 kg)</li>
+        <li>Contrôler le démarreur sur banc : solénoïde, charbons, pignonnerie</li>
+        <li>Remplacer si nécessaire (neuf ou reconditionné)</li>
+        <li>Installer le nouveau démarreur et serrer les vis au couple</li>
+        <li>Rebrancher les câbles dans le bon ordre et bon serrage</li>
+        <li>Rebrancher la batterie et tester le démarrage</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Clé dynamométrique — jeu de douilles — tournevis — multimètre — banc de test démarreur</div>
+      <div class="caution-box"><strong>Point d'attention :</strong> Un démarreur lent peut indiquer une batterie faible. Tester la batterie systématiquement avant de remplacer le démarreur.</div>
+    </section>
+
+    <!-- TASK 10 -->
+    <section class="task" id="tache-10">
+      <h3 class="task-title"><span class="task-badge">10</span> Remplacement de batterie</h3>
+      <p class="task-desc">La batterie est le cœur électrique du véhicule. Sur les véhicules récents, son remplacement nécessite un codage avec la valise de diagnostic.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Éteindre complètement le véhicule et retirer la clé</li>
+        <li>Localiser la batterie (compartiment moteur ou coffre selon modèle)</li>
+        <li>Déconnecter en premier la borne NÉGATIVE (noir, -)</li>
+        <li>Déconnecter ensuite la borne POSITIVE (rouge, +)</li>
+        <li>Retirer le système de fixation (barre ou patte de maintien)</li>
+        <li>Extraire l'ancienne batterie (15 à 25 kg)</li>
+        <li>Nettoyer les cosses si oxydation présente (eau + bicarbonate)</li>
+        <li>Installer la nouvelle batterie de même capacité (Ah) et technologie</li>
+        <li>Reconnecter d'abord la borne POSITIVE puis la NÉGATIVE</li>
+        <li>Réinitialiser les systèmes électroniques si nécessaire (radio, vitres, toit ouvrant)</li>
+        <li>Sur véhicules récents : coder la batterie avec la valise de diagnostic</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Clé de 10 (cosses) — clé de 13 ou 8 (fixation) — brosse métallique — valise diagnostic</div>
+      <div class="caution-box critical"><strong>Point d'attention :</strong> Sur les véhicules récents avec Stop &amp; Start ou technologie AGM, le codage de la batterie est obligatoire — sans cela, le calculateur de charge détruit la batterie prématurément.</div>
+    </section>
+
+    <!-- TASK 11 -->
+    <section class="task" id="tache-11">
+      <h3 class="task-title"><span class="task-badge">11</span> Réparation circuit de refroidissement</h3>
+      <p class="task-desc">La surchauffe moteur est une panne grave qui peut causer des dommages irréversibles. Le diagnostic méthodique permet d'identifier la cause et d'éviter la casse moteur.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Laisser refroidir le moteur avant toute intervention</li>
+        <li>Vérifier visuellement les durites : fissures, fuites au niveau des colliers</li>
+        <li>Vérifier le niveau du liquide dans le vase d'expansion</li>
+        <li>Contrôler le thermostat : plonger dans de l'eau chaude à plus de 85°C — il doit s'ouvrir</li>
+        <li>Contrôler le thermo-contact (sonde de température) au multimètre selon valeurs constructeur</li>
+        <li>Inspecter le radiateur : fuites, ailettes bouchées ou écrasées</li>
+        <li>Vérifier la courroie ou l'entraînement de la pompe à eau</li>
+        <li>Remplacer les éléments défectueux identifiés</li>
+        <li>Remplir le circuit et effectuer une purge complète</li>
+        <li>Démarrer et surveiller la montée en température jusqu'à ouverture du thermostat</li>
+        <li>Vérifier que le moto-ventilateur se déclenche correctement</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Multimètre — thermomètre — clé dynamométrique — colliers de serrage — antigel — bac de récupération</div>
+      <div class="caution-box critical"><strong>Point d'attention :</strong> Un moteur qui surchauffe peut subir une casse grave (joint de culasse, déformation culasse) en quelques minutes. Arrêter immédiatement le véhicule en cas de témoin température rouge.</div>
+    </section>
+
+    <!-- TASK 12 -->
+    <section class="task" id="tache-12">
+      <h3 class="task-title"><span class="task-badge">12</span> Changement de filtres (air moteur + habitacle)</h3>
+      <p class="task-desc">Les filtres assurent la protection du moteur et de l'habitacle contre les particules. Leur remplacement régulier préserve les performances et la qualité de l'air intérieur.</p>
+      <h4 class="subtitle">Déroulement</h4>
+      <ol class="steps">
+        <li>Ouvrir le boîtier de filtre à air (clips ou vis sur le dessus du moteur)</li>
+        <li>Retirer l'ancien filtre et souffler le boîtier pour enlever poussière et débris</li>
+        <li>Installer le nouveau filtre à air dans le bon sens</li>
+        <li>Refermer le boîtier et vérifier que les clips sont bien en place</li>
+        <li>Localiser le filtre habitacle (derrière la boîte à gants ou sous le tableau de bord)</li>
+        <li>Ouvrir le volet d'accès (à clips) et retirer l'ancien filtre</li>
+        <li>Nettoyer le logement avec un chiffon</li>
+        <li>Installer le nouveau filtre en respectant le sens de circulation de l'air</li>
+        <li>Refermer le volet d'accès</li>
+      </ol>
+      <div class="tools-box"><span class="tools-label">Outils</span> Chiffon — soufflette — filtre à air neuf — filtre habitacle neuf</div>
+      <div class="caution-box"><strong>Point d'attention :</strong> Un filtre à air colmaté augmente la consommation de carburant et réduit les performances moteur. À remplacer tous les 15 000 à 30 000 km.</div>
+    </section>
+
+    <!-- CONCLUSION -->
+    <section class="section" id="conclusion">
+      <h2 class="section-title">Conclusion</h2>
+      <p>À la clôture de ce modeste travail, je confirme que le stage est la meilleure méthode permettant au stagiaire de rapprocher théorie et pratique avec la réalité du terrain professionnel.</p>
+      <p>La période passée chez <strong>Garage Auto Fattouh</strong> m'a permis de découvrir le monde professionnel, d'approfondir mes connaissances pratiques, et de comprendre que la vie professionnelle est bien différente du cadre scolaire — et que toute formation a besoin d'une pratique concrète pour être réellement maîtrisée.</p>
+      <p>J'ai pu mettre en œuvre les compétences acquises durant ma formation en diagnostic électronique embarqué automobile, tout en développant de nouvelles capacités techniques et relationnelles essentielles dans le métier de technicien automobile.</p>
+      <p>Finalement, je renouvelle ma profonde reconnaissance envers tous ceux qui m'ont aidé à réaliser ce travail, et je remercie particulièrement mon encadrant <strong>EL ALLALI M'Hamed</strong> ainsi que toute l'équipe du Garage Auto Fattouh pour leur patience et leur pédagogie.</p>
+      <div class="conclusion-end">
+        <div class="conclusion-divider"></div>
+        <p class="conclusion-merci">Merci</p>
+        <div class="conclusion-meta">
+          <span>Garage Auto Fattouh — Souk Sebt</span>
+          <span class="conclusion-dot">•</span>
+          <span>CMC Beni Mellal — 2025/2026</span>
+          <span class="conclusion-dot">•</span>
+          <span>Akram Fattouh</span>
+        </div>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <p>Rapport de Stage — Akram Fattouh • Garage Auto Fattouh • CMC Béni Mellal • 2025/2026</p>
+    </footer>
+
+  </main>
+
+  <script>
+    // Sidebar
+    const sidebar = document.getElementById('sidebar');
+    const menuBtn = document.getElementById('menuBtn');
+    const closeBtn = document.getElementById('sidebarClose');
+
+    menuBtn.addEventListener('click', () => sidebar.classList.add('open'));
+    closeBtn.addEventListener('click', () => sidebar.classList.remove('open'));
+
+    document.querySelectorAll('.sidebar-links a').forEach(a => {
+      a.addEventListener('click', () => sidebar.classList.remove('open'));
+    });
+
+    // Active link highlight
+    const sections = document.querySelectorAll('.section, .task');
+    const links = document.querySelectorAll('.sidebar-links a');
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const id = entry.target.id;
+          links.forEach(link => {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        }
+      });
+    }, { rootMargin: '-20% 0px -70% 0px' });
+
+    sections.forEach(s => observer.observe(s));
+  </script>
+
+</body>
+</html>
